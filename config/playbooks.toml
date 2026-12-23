@@ -1,0 +1,47 @@
+# Versioned playbook catalog. Policy changes are reviewed here, not in prompts.
+version = "2026-12-23"
+
+[[playbook]]
+id = "onboarding_session"
+reasons = ["low_adoption"]
+min_mrr = 0
+max_discount_pct = 0
+channel = "email"
+min_days_between_uses = 60
+brief = "Offer a 30-minute session on the features the team has not used."
+
+[[playbook]]
+id = "support_review"
+reasons = ["support"]
+min_mrr = 0
+max_discount_pct = 0
+channel = "call"
+min_days_between_uses = 30
+brief = "Review open issues with a support lead and agree on next steps."
+
+[[playbook]]
+id = "plan_adjustment"
+reasons = ["price"]
+min_mrr = 0
+max_discount_pct = 0
+channel = "email"
+min_days_between_uses = 90
+brief = "Compare the current plan with actual usage and suggest a better fit."
+
+[[playbook]]
+id = "annual_discount"
+reasons = ["price"]
+min_mrr = 300
+max_discount_pct = 10
+channel = "call"
+min_days_between_uses = 180
+brief = "Offer an annual commitment with a discount up to the catalog limit."
+
+[[playbook]]
+id = "account_check_in"
+reasons = ["price", "support", "low_adoption", "unknown"]
+min_mrr = 0
+max_discount_pct = 0
+channel = "email"
+min_days_between_uses = 30
+brief = "Ask how the product is working for the team and offer a short call."
